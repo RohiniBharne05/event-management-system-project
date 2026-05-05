@@ -1,0 +1,18 @@
+{
+  "name": "event-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack MERN Event Management System with Microservices",
+  "scripts": {
+    "install:all": "npm install --prefix user-service && npm install --prefix event-service && npm install --prefix registration-service && npm install --prefix notification-service && npm install --prefix client",
+    "start:user": "npm start --prefix user-service",
+    "start:event": "npm start --prefix event-service",
+    "start:registration": "npm start --prefix registration-service",
+    "start:notification": "npm start --prefix notification-service",
+    "start:client": "npm run dev --prefix client",
+    "dev:user": "npm run dev --prefix user-service",
+    "dev:event": "npm run dev --prefix event-service",
+    "dev:registration": "npm run dev --prefix registration-service",
+    "dev:notification": "npm run dev --prefix notification-service"
+  },
+  "private": true
+}
